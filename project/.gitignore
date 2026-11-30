@@ -1,0 +1,26 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+*.swp
+
+# Secrets / credentials — never commit real passwords, API keys, or license files
+*.key
+*.pem
+secrets.*
+*credentials*
+*password*
+
+# Large binary installers — don't commit these, link to them instead
+*.deb
+*.msi
+*.iso
+*.ova
+*.ovf
+*.vmdk
+*.vmx
+
+# Wordlists (large / already public, e.g. rockyou.txt)
+rockyou*.txt
